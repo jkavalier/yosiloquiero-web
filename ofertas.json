@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-28T15:01:31+01:00",
+  "actualizado": "2026-11-28T16:01:30+01:00",
   "ofertas": [
+    {
+      "titulo": "Adaptador WiFi Powerline Devolo Magic 2 WiFi 6 Next, hasta 3.000 Mbps",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 219.9,
+      "precio_actual": 145.5,
+      "descuento_porcentaje": 34,
+      "ahorro_euros": 74.4,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/310rjzijbcL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FC7PZNXC?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Estación de carga USB UNITEK 10 puertos 60W",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 62.99,
+      "precio_actual": 37.04,
+      "descuento_porcentaje": 41,
+      "ahorro_euros": 25.95,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41-qDG1cYQL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01AA5G8MS?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Disco duro externo WD My Book Duo 16TB",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 736.99,
+      "precio_actual": 434.25,
+      "descuento_porcentaje": 41,
+      "ahorro_euros": 302.74,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/319dsEcjwoL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B073ZMWD98?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Microondas con grill Candy Wave 800 44L",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 621.07,
+      "precio_actual": 349,
+      "descuento_porcentaje": 44,
+      "ahorro_euros": 272.07,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31NSuzQz-ML._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DKT8XTY2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Altavoz Bluetooth Lexibook Stitch con micrófono",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 59.99,
+      "precio_actual": 30.91,
+      "descuento_porcentaje": 48,
+      "ahorro_euros": 29.08,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41s2-BpTIvL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DG2GYF6D?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Báscula digital OMRON HN289 extraplana",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 35.99,
+      "precio_actual": 18.5,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 17.49,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/31KBSrHDGzL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B00HEDASU8?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Smartwatch LIMIGE FV12 1,43″ AMOLED",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 112.98,
+      "precio_actual": 55.99,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 56.99,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/51rHuzuPKJL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0HHN8BBFT?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
+    {
+      "titulo": "Cargador de baterías Ansmann ALCS 2-24A para 2V, 6V, 12V y 24V",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 34.99,
+      "precio_actual": 16.68,
+      "descuento_porcentaje": 52,
+      "ahorro_euros": 18.31,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41GEjGK-gdL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B000KAMDF0?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:01"
+    },
     {
       "titulo": "Auriculares gaming Turtle Beach Recon 70 Negro",
       "condicion": "Estado: Muy Bueno",
