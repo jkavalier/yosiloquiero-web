@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-28T16:01:30+01:00",
+  "actualizado": "2026-11-28T17:01:39+01:00",
   "ofertas": [
+    {
+      "titulo": "Casco de bicicleta de montaña KINGBIKE NTA-8776 L (58-62 cm)",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 56.99,
+      "precio_actual": 39.99,
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 17,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/412tnPTapFL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GK1KKCPD?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Micrófono USB Logitech G Blue Yeti, plata",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 118.29,
+      "precio_actual": 74.62,
+      "descuento_porcentaje": 37,
+      "ahorro_euros": 43.67,
+      "valoracion": 4.7,
+      "imagen_url": "https://images-na.ssl-images-amazon.com/images/I/31HA5tONG9L.jpg",
+      "url_producto": "https://www.amazon.es/dp/B002VA464S?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Árbol rascador para gatos Fudajo 132 cm con casa y postes de sisal",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 76.99,
+      "precio_actual": 48.02,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 28.97,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41LESRbPkzL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CFVNQ868?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Marco de fotos digital Yalilia 15,6 pulgadas 64 GB",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 167.2,
+      "precio_actual": 103.74,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 63.46,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41GzAPRXadL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0G7JP59H5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Calentador de agua electrónico CLAGE DEX Next S 18-27 kW",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 895.56,
+      "precio_actual": 553.09,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 342.47,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/21y3286kpzL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CR7XP9JF?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Calientacamas Beurer UB 60 150 x 80 cm",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 89.99,
+      "precio_actual": 49.53,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 40.46,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/411mNGxsdcL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CMD7HVS2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Cartera Timberland de nailon con 13 bolsillos para tarjetas, caqui",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 37.35,
+      "precio_actual": 18.9,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 18.45,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/51T-Z7qT-9L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01BPEOA82?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Memoria USB Philips FM32FD05B 32 GB",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 15.65,
+      "precio_actual": 7.79,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 7.86,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41JKW+w3WpL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0047CPANE?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
     {
       "titulo": "Adaptador WiFi Powerline Devolo Magic 2 WiFi 6 Next, hasta 3.000 Mbps",
       "condicion": "Estado: Muy Bueno",
