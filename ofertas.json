@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-28T17:31:03+01:00",
+  "actualizado": "2026-11-28T18:01:38+01:00",
   "ofertas": [
+    {
+      "titulo": "Impresora fotográfica portátil HP Sprocket 2x3 pulgadas",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 124.99,
+      "precio_actual": 80.45,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 44.54,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41c5MxKcMUL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08LNZ4S4T?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Smartphone Google Pixel 10 128GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 899,
+      "precio_actual": 572.29,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 326.71,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31+nL63hDML._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FHK7S731?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Cochecito Maxi-Cosi Eva3 Select Grey",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 249.99,
+      "precio_actual": 159.99,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 90,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41kdBw1e2eL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DY8BRK35?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Guantes de gimnasio COFIT sin dedos con muñequera, talla S",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 14.99,
+      "precio_actual": 9.49,
+      "descuento_porcentaje": 37,
+      "ahorro_euros": 5.5,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41EC2wyrSSL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GFHWLSVD?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Televisor portátil THOMSON 32\" HD Ready",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 760.9,
+      "precio_actual": 467.42,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 293.48,
+      "valoracion": 4.2,
+      "imagen_url": "https://images-na.ssl-images-amazon.com/images/I/31ZFio+jhzL.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F6NSQTPY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Puf HOME DECO FACTORY HD0541 acanalado trenzado 36x36x36 cm",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 70.31,
+      "precio_actual": 41.79,
+      "descuento_porcentaje": 41,
+      "ahorro_euros": 28.52,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41vh5oqz0sL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DX1GY6Z9?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Soporte para monitor Trust Monta 41 x 22 cm, Negro",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 29.99,
+      "precio_actual": 16.59,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 13.4,
+      "valoracion": 4.8,
+      "imagen_url": "https://m.media-amazon.com/images/I/61G-4TrvuKL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CS3VJYST?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
+    {
+      "titulo": "Altavoces para exterior OSD Audio LS2 6,3 cm",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 172.56,
+      "precio_actual": 20.69,
+      "descuento_porcentaje": 88,
+      "ahorro_euros": 151.87,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31KsMiHEIJL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07DJZ6389?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:01"
+    },
     {
       "titulo": "Gafas de sol FEISEDY B2622 retro doble puente",
       "condicion": "Estado: ¡Nuevo!",
