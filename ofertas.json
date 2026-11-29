@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T12:00:51+01:00",
+  "actualizado": "2026-11-29T13:01:26+01:00",
   "ofertas": [
+    {
+      "titulo": "Panel solar portátil Hyuduo 50W monocristalino",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 65,
+      "precio_actual": 43.65,
+      "descuento_porcentaje": 33,
+      "ahorro_euros": 21.35,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/414oBW6PXNL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BRKWL7V6?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Mancuernas hexagonales SONGMICS 2 x 2,5 kg",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 26.99,
+      "precio_actual": 16.92,
+      "descuento_porcentaje": 37,
+      "ahorro_euros": 10.07,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/41K37XZN2sL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0775N2JCQ?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Tarjetero VULKIT con monedero y protección RFID",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 29.99,
+      "precio_actual": 18.23,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 11.76,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/51PGQfbYNsL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0H8NCNCF4?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.93,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 17.94,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41G5o5+ktaL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07BF8PL2W?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Hub USB Satechi 5 en 1 para escritorio, plata",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 39.99,
+      "precio_actual": 22.49,
+      "descuento_porcentaje": 44,
+      "ahorro_euros": 17.5,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/31O7ElrfrFL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B075Y3J31Y?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Proyector portátil MENIOO con apps integradas y autoenfoque",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 132.81,
+      "precio_actual": 68.68,
+      "descuento_porcentaje": 48,
+      "ahorro_euros": 64.13,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41Z2vqNBsDL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FPWX1GZK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Guantes de fitness ATERCEL con palma acolchada y cierre de velcro",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 14.99,
+      "precio_actual": 7.6,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 7.39,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/51NpJ5sBFRS._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B092CLYLP5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Pesa rusa Rebel Electro 6 kg",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 40,
+      "precio_actual": 16.34,
+      "descuento_porcentaje": 59,
+      "ahorro_euros": 23.66,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31a4HhUAwIL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0G4RZ5WX2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
     {
       "titulo": "Auriculares inalámbricos gaming SteelSeries Arctis Nova 7X",
       "condicion": "Estado: ¡Nuevo!",
