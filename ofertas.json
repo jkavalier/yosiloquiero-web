@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T17:31:00+01:00",
+  "actualizado": "2026-11-29T18:00:51+01:00",
   "ofertas": [
+    {
+      "titulo": "Dron Antigravity A1 8K 360°",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 1724,
+      "precio_actual": 1079,
+      "descuento_porcentaje": 37,
+      "ahorro_euros": 645,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31G8ZEIrUEL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GTR2W7K3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Soporte magnético para coche Syncwire para rejilla de ventilación",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 18.99,
+      "precio_actual": 11.83,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 7.16,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41CEi3n6l7L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07Q9LZHR8?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.12,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 17.13,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41jsn6icZ1L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09VGXYRMY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Tarjetero de cuero VULKIT con monedero y protección RFID, para 10 tarjetas",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 29.99,
+      "precio_actual": 18.23,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 11.76,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/516rVUXknlL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0H8NBJ764?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Batería externa ORICO 5000 mAh 22,5 W con cable USB-C integrado",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 39.99,
+      "precio_actual": 23.99,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 16,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31TiMcUhzXL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0G8V3P26H?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Soporte de monitor doble ErGear para 13-32\"",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 59.99,
+      "precio_actual": 30.61,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 29.38,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41MvD6P-iIL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FQM5K3RX?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Mochila Vans Old Skool 22 litros",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 48,
+      "precio_actual": 21.6,
+      "descuento_porcentaje": 55,
+      "ahorro_euros": 26.4,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41b1AYKLabL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FX5834B9?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Tablet DEERTiME 10\" 128GB",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 299.99,
+      "precio_actual": 95.99,
+      "descuento_porcentaje": 68,
+      "ahorro_euros": 204,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/512CdAV05XL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0HD7KG7L3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
     {
       "titulo": "Gafas de sol Hawkers Aura polarizadas",
       "condicion": "Estado: ¡Nuevo!",
