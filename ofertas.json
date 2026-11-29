@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T13:01:26+01:00",
+  "actualizado": "2026-11-29T14:00:56+01:00",
   "ofertas": [
+    {
+      "titulo": "Televisor LED LG 24TQ510S 24″ HD",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 217.62,
+      "precio_actual": 151.05,
+      "descuento_porcentaje": 31,
+      "ahorro_euros": 66.57,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41y52wZzQaL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09ZV7BJJM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Mando inalámbrico PDP Azul para Nintendo Switch",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 31.52,
+      "precio_actual": 20.62,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 10.9,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41BzsSXWPTL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BXB8P7SZ?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Cinturón de musculación SINOVATI de cuero con hebilla, 10 cm",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 58.99,
+      "precio_actual": 35.69,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 23.3,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/418FB-73l7L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07VF8WHQX?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.79,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 17.8,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41n35D7VmwL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07MNX1LR7?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Tapón con pajita Hydro Flask Flex Wide Mouth Black",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 14.5,
+      "precio_actual": 8.7,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 5.8,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31N95S-iqTL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07NSQTQK9?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Tablet TECLAST P50 11″ 128GB",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 269,
+      "precio_actual": 129.99,
+      "descuento_porcentaje": 52,
+      "ahorro_euros": 139.01,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/51dSSBkxKLL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09FLBM2NN?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Mochila Kipling Seoul S 35 x 25 x 18 cm",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 89.9,
+      "precio_actual": 42,
+      "descuento_porcentaje": 53,
+      "ahorro_euros": 47.9,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/41KRaPbcxDL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GYF4SJRK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
+    {
+      "titulo": "Soporte de pared para monitor HFTEK HF19DW, 15-27\", VESA 75/100",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 76.49,
+      "precio_actual": 30.81,
+      "descuento_porcentaje": 60,
+      "ahorro_euros": 45.68,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/4127pKQ2oeL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B015ZIDYMW?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "14:00"
+    },
     {
       "titulo": "Panel solar portátil Hyuduo 50W monocristalino",
       "condicion": "Estado: Como Nuevo",
