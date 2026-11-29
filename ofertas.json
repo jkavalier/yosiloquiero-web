@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T08:00:54+01:00",
+  "actualizado": "2026-11-29T09:00:46+01:00",
   "ofertas": [
+    {
+      "titulo": "Cámara EVIL Sony Alpha 6100 con objetivos 16-50 mm y 55-210 mm",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 1099,
+      "precio_actual": 762.68,
+      "descuento_porcentaje": 31,
+      "ahorro_euros": 336.32,
+      "valoracion": 4.8,
+      "imagen_url": "https://m.media-amazon.com/images/I/41iL1j5+QgL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DPN4W4HK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Casco de esquí Black Crevice Gstaad con visera, talla 51-53 cm",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 164.99,
+      "precio_actual": 99.98,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 65.01,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41fdHLT0jnL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07H9TY5Q6?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Auriculares inalámbricos Skullcandy Dime 3",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 39.99,
+      "precio_actual": 20.82,
+      "descuento_porcentaje": 48,
+      "ahorro_euros": 19.17,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/21OsOVRCvlL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CFCHY7YM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Proyector Microsoft Surface Pro",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 1392.93,
+      "precio_actual": 708.72,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 684.21,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31HRAXGiihL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0D1YFBZ9F?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Impresora multifunción Canon PIXMA TR4755i Wi-Fi",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 108.35,
+      "precio_actual": 55.41,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 52.94,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41S6SuXIKiL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FJSLRQMK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Termo Stanley Classic Legendary 1,9 L",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 74.95,
+      "precio_actual": 37.5,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 37.45,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31GxXTfIUnL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07P7B2XHT?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Mochila Eastpak Pak'r 24 L Checker Burgundy",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 43.77,
+      "precio_actual": 19.99,
+      "descuento_porcentaje": 54,
+      "ahorro_euros": 23.78,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31cS4gCheKL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GZ45JN6D?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
+    {
+      "titulo": "Batería externa Belkin BoostCharge 10000 mAh con cable USB-C",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 29.99,
+      "precio_actual": 9.99,
+      "descuento_porcentaje": 67,
+      "ahorro_euros": 20,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/316o3qe2KgL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DJFJFFKG?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "09:00"
+    },
     {
       "titulo": "Monocular Hawke Endurance ED 8x25 verde",
       "condicion": "Estado: Como Nuevo",
