@@ -1,6 +1,42 @@
 {
-  "actualizado": "2026-11-29T20:31:31+01:00",
+  "actualizado": "2026-11-29T21:02:24+01:00",
   "ofertas": [
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.12,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 17.13,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41n35D7VmwL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07MR3H1CJ?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "21:02"
+    },
+    {
+      "titulo": "Cartera DODENSHA de piel con monedero y protección RFID",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 65.99,
+      "precio_actual": 39.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 26,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41tAz0QLuaL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DSJ6LW42?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "21:02"
+    },
+    {
+      "titulo": "Soporte de escritorio Ergosolid para 2 pantallas de 17 a 27″",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 79.98,
+      "precio_actual": 46.21,
+      "descuento_porcentaje": 42,
+      "ahorro_euros": 33.77,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31v5tjE7vvL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0917HVLGM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "21:02"
+    },
     {
       "titulo": "Botas de nieve Helly Hansen Garibaldi Vl, talla 37",
       "condicion": "Estado: ¡Nuevo!",
