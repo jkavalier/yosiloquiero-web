@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T09:00:46+01:00",
+  "actualizado": "2026-11-29T10:00:46+01:00",
   "ofertas": [
+    {
+      "titulo": "Pilas AAA Energizer Alkaline Power, pack de 20",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 13.95,
+      "precio_actual": 9.5,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 4.45,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/51LKa4SRfuL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CHFP7XZ2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Casco de esquí Black Crevice Streif talla L",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 76.99,
+      "precio_actual": 49.98,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 27.01,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41-P03OPsUL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07HKKZT1X?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Mesa solar plegable de camping Technaxx TX-252 60W",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 108.55,
+      "precio_actual": 66.89,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 41.66,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31Thn2hUlkL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CRVW6N7X?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Bombilla LED inteligente Govee E27 WiFi y Bluetooth, pack de 2",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 22.99,
+      "precio_actual": 13.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 9,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31jaeRQMwLL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0C3VLCFJR?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Smartwatch Apple Watch Series 10 GPS 46 mm",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 598.33,
+      "precio_actual": 305.57,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 292.76,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31h01VWnMfL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DGJ3WVZL?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Mochila Eastpak Pak'r 24 L Checker Grey",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 55,
+      "precio_actual": 27.5,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 27.5,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31+hLXS2kUL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GZ3S5LMH?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Botella térmica Stanley IceFlow Flip Straw 2.0 1,9 L",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 75,
+      "precio_actual": 37.5,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 37.5,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/21obBMlEDgL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FZVR18NC?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Soporte elevador para monitor Fellowes Smart Suites, ajustable en altura",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 33.94,
+      "precio_actual": 12.88,
+      "descuento_porcentaje": 62,
+      "ahorro_euros": 21.06,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/31ZHany4SwL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B001DJ80RC?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
     {
       "titulo": "Cámara EVIL Sony Alpha 6100 con objetivos 16-50 mm y 55-210 mm",
       "condicion": "Estado: Muy Bueno",
