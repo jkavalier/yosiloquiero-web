@@ -1,6 +1,78 @@
 {
-  "actualizado": "2026-11-29T18:00:51+01:00",
+  "actualizado": "2026-11-29T19:00:46+01:00",
   "ofertas": [
+    {
+      "titulo": "Mini dron plegable SEKOsamrt TT19LCD con cámara 4K y pantalla LCD",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 87.74,
+      "precio_actual": 59.99,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 27.75,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/51FZifU83wL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0H69S91NT?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.12,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 17.13,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41oFApbXlYL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09VGWJPXC?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
+    {
+      "titulo": "Cartera de piel Berliner Bags con monedero y protección RFID",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 49.99,
+      "precio_actual": 29.99,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 20,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41rADyICP0L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CG5ZC7SR?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
+    {
+      "titulo": "Smartphone Samsung Galaxy A14 128 GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 192.27,
+      "precio_actual": 111.17,
+      "descuento_porcentaje": 42,
+      "ahorro_euros": 81.1,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/410eBA6nIpL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BWS846Q9?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
+    {
+      "titulo": "Lámpara de noche LED 3D Paladone GloBuddies Cheer Bear",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 33.17,
+      "precio_actual": 14.98,
+      "descuento_porcentaje": 55,
+      "ahorro_euros": 18.19,
+      "valoracion": 4.8,
+      "imagen_url": "https://m.media-amazon.com/images/I/41S0hglZGgL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DYKBYFSF?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
+    {
+      "titulo": "Mochila Herschel Classic XL 30L",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 65,
+      "precio_actual": 28.79,
+      "descuento_porcentaje": 56,
+      "ahorro_euros": 36.21,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/3158Nb81ODL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CL889NKW?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:00"
+    },
     {
       "titulo": "Dron Antigravity A1 8K 360°",
       "condicion": "Estado: ¡Nuevo!",
