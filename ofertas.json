@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T10:00:46+01:00",
+  "actualizado": "2026-11-29T11:00:43+01:00",
   "ofertas": [
+    {
+      "titulo": "Calculadora científica Casio fx-991CW+",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 42.19,
+      "precio_actual": 28.68,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 13.51,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31L5JCo5Y5L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0G52ZCYCW?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Set de cubertería Villeroy & Boch Montauk 24 piezas",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 245,
+      "precio_actual": 163.99,
+      "descuento_porcentaje": 33,
+      "ahorro_euros": 81.01,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31qOzP7HfML._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07BVP4DKM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Deshumidificador Amig MIST 20 L/día",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 209,
+      "precio_actual": 136.97,
+      "descuento_porcentaje": 34,
+      "ahorro_euros": 72.03,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31lLn-yb7FL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F9433QFG?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Soporte de escritorio para monitor Hemudu ajustable en altura",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 39.99,
+      "precio_actual": 24.68,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 15.31,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31MGtDfeSXL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07JNJHK4R?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Botella térmica Hydro Flask Flex Cap 710 ml",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 41.95,
+      "precio_actual": 25.17,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 16.78,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/21zFv6meSGL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DG36YPZM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Smartphone Nothing Phone (2a) Plus 12+256 GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 546.46,
+      "precio_actual": 291.92,
+      "descuento_porcentaje": 47,
+      "ahorro_euros": 254.54,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41ggezCU+AL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0D95SK41T?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Mochila Kipling Seoul 27L para portátil de 15″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 99.9,
+      "precio_actual": 49.95,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 49.95,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31Wl3f-PkCL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0H75663NL?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Exprimidor de cítricos Girmi SR0201, 700 cc",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 30.07,
+      "precio_actual": 11.39,
+      "descuento_porcentaje": 62,
+      "ahorro_euros": 18.68,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41YL+nxXdLL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01N9WCT2J?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
     {
       "titulo": "Pilas AAA Energizer Alkaline Power, pack de 20",
       "condicion": "Estado: Como Nuevo",
