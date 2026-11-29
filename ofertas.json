@@ -1,6 +1,90 @@
 {
-  "actualizado": "2026-11-29T19:30:21+01:00",
+  "actualizado": "2026-11-29T20:02:47+01:00",
   "ofertas": [
+    {
+      "titulo": "Disco duro externo SanDisk Professional G-Drive ArmorATD 6TB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 315.99,
+      "precio_actual": 222.65,
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 93.34,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31xqCJjL0+L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0D267VPF5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Unidad de DVD externa ASUS ZenDrive U9M USB-C y USB-A",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 53.79,
+      "precio_actual": 36.09,
+      "descuento_porcentaje": 33,
+      "ahorro_euros": 17.7,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31oiKANpttL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0774L36BY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Cafetera de filtro WMF Stelio Aroma, 10 tazas, jarra de cristal",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 64.89,
+      "precio_actual": 41.55,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 23.34,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41bbucODz8L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DKFZZDTF?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Casco de bicicleta Meteor Marven ajustable",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 44.12,
+      "precio_actual": 26.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 17.13,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41feD7Tlx7L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09VGW8K5V?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Cartera DODENSHA de piel con monedero y protección RFID para AirTag",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 65.99,
+      "precio_actual": 39.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 26,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/514OJoa-agL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DSJ666QK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Regleta de enchufes Brennenstuhl Bremounta 5 tomas con 2 USB C y cable de 3 m",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 28.81,
+      "precio_actual": 15.83,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 12.98,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31wrWRskAWL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CPJK8BR2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
+    {
+      "titulo": "Auriculares Bluetooth diadema DOQAUS Care 1, 90 horas",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 49.99,
+      "precio_actual": 25.41,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 24.58,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/314LideoA6L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0C7TJMT2K?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "20:02"
+    },
     {
       "titulo": "Caja de ordenador Thermaltake View 380 WS ARGB ATX de doble cámara",
       "condicion": "Estado: Como Nuevo",
