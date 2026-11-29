@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-29T16:00:49+01:00",
+  "actualizado": "2026-11-29T17:01:12+01:00",
   "ofertas": [
+    {
+      "titulo": "Pesas de tobillo y muñeca Yes4All neopreno 1,4 kg (par)",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 15.18,
+      "precio_actual": 9.82,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 5.36,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41uIOZcTRUL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B06XS5NXK7?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Juego de mancuernas ajustables Wemk 20 kg, 2 en 1 con barra de conexión",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 58.99,
+      "precio_actual": 37.78,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 21.21,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41LqixKrtoL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B094Y4X2D3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Disco duro externo Seagate 2TB USB 3.0",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 146.25,
+      "precio_actual": 91.13,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 55.12,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/21Y2T3kG97L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07CRG94G3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Cartera DODENSHA MagSnap de cuero con cierre magnético y protección RFID",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 65.99,
+      "precio_actual": 39.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 26,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41GHV4Pdt3L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0D21R43FT?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Entrenador abdominal plegable RELIFE con 3 niveles de resistencia",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 69.99,
+      "precio_actual": 41.93,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 28.06,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41SYlvcQ1-L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FX9T6H9Y?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Estuche de transporte rígido STARTRC Games para Nintendo Switch 2, IP67 impermeable",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 64.58,
+      "precio_actual": 38.77,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 25.81,
+      "valoracion": 4.8,
+      "imagen_url": "https://m.media-amazon.com/images/I/41anZf9fT7L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F4X6K8FL?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Báscula de cocina Girmi PS84, 5 kg, bol de 1 litro",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 33.6,
+      "precio_actual": 17.9,
+      "descuento_porcentaje": 47,
+      "ahorro_euros": 15.7,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31HmY6iiYpL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08KHNDPJ3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
+    {
+      "titulo": "Power bank EcoFlow Rapid 25000 mAh 170 W",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 99.99,
+      "precio_actual": 49.99,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 50,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/31Wlgw5PRLL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FCY4CW6Z?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:01"
+    },
     {
       "titulo": "Botella térmica Blockhütte 500 ml de acero inoxidable",
       "condicion": "Estado: ¡Nuevo!",
