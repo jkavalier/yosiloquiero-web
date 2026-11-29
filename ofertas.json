@@ -1,6 +1,18 @@
 {
-  "actualizado": "2026-11-29T19:00:46+01:00",
+  "actualizado": "2026-11-29T19:30:21+01:00",
   "ofertas": [
+    {
+      "titulo": "Caja de ordenador Thermaltake View 380 WS ARGB ATX de doble cámara",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 151.84,
+      "precio_actual": 69.56,
+      "descuento_porcentaje": 54,
+      "ahorro_euros": 82.28,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/4109paDhilL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FP4R2SJ1?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "19:30"
+    },
     {
       "titulo": "Mini dron plegable SEKOsamrt TT19LCD con cámara 4K y pantalla LCD",
       "condicion": "Estado: ¡Nuevo!",
