@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-30T12:00:25+01:00",
+  "actualizado": "2026-11-30T13:01:10+01:00",
   "ofertas": [
+    {
+      "titulo": "Soporte de monitor de mesa RICOO TS2211 para pantallas de 13-30 ″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 39.99,
+      "precio_actual": 27.99,
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 12,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/4107SqpKo6L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01B6KK5SY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Abalorio para pulseras MGIUL ratón de plata de ley 925",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 25.06,
+      "precio_actual": 16.99,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 8.07,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41Ho9ZsOe4L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FC6D273M?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Regleta de enchufes Brennenstuhl Ecolor 4 tomas con 2 puertos USB",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 18.99,
+      "precio_actual": 12.88,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 6.11,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31p0ShxMj8L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07K75LPJ5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Gafas de protección contra la luz azul Gaoye, 2 unidades, transparente y rosa",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 12.16,
+      "precio_actual": 7.92,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 4.24,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41zKLPKYUZL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CY8QXZZY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Aislante térmico para latas YETI Rambler Colster Slim 250 ml",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 30,
+      "precio_actual": 19.5,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 10.5,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/21OhtobHVjL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BWNMBM7D?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Smartphone Samsung Galaxy A71 128 GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 249.99,
+      "precio_actual": 137.21,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 112.78,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/31YYPrkwreL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B083G7XD57?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Auriculares Bluetooth HUAWEI FreeBuds Pro 3",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 331.29,
+      "precio_actual": 175.66,
+      "descuento_porcentaje": 47,
+      "ahorro_euros": 155.63,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41DaOQzpV5L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CJX84JLV?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
+    {
+      "titulo": "Reloj inteligente infantil IOWODO 4G con GPS y videollamada",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 129.99,
+      "precio_actual": 49.99,
+      "descuento_porcentaje": 62,
+      "ahorro_euros": 80,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41wMDd9xP6L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0HHMFN8LZ?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "13:01"
+    },
     {
       "titulo": "Calculadora de bolsillo Texas Instruments TI-106 II, azul",
       "condicion": "Estado: Como Nuevo",
