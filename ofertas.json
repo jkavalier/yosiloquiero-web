@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-30T09:00:50+01:00",
+  "actualizado": "2026-11-30T10:00:47+01:00",
   "ofertas": [
+    {
+      "titulo": "Smartphone Xiaomi 14T 256GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 536.16,
+      "precio_actual": 353.43,
+      "descuento_porcentaje": 34,
+      "ahorro_euros": 182.73,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41onuG+MMrL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DJ33DQC2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Tarjeta microSD Samsung T7 512 GB UHS-I U3",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 137.3,
+      "precio_actual": 87.77,
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 49.53,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41qtzQrE95L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GMRHHCHC?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Cargador USB-C SBS Pulse Power 140W GaN",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 79.99,
+      "precio_actual": 49.99,
+      "descuento_porcentaje": 38,
+      "ahorro_euros": 30,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/31g6b7ZR8IL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0G48XVPJ3?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Regleta eléctrica KEMELO 2 m con 12 tomas y 4 USB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 39.18,
+      "precio_actual": 22.04,
+      "descuento_porcentaje": 44,
+      "ahorro_euros": 17.14,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31v5b+opOZL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FNCPT3B5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Soporte para monitor Relaxdays de bambú 54x23 cm",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 29.99,
+      "precio_actual": 15.48,
+      "descuento_porcentaje": 48,
+      "ahorro_euros": 14.51,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/51NhT7oA63L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B091BC7CZG?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Proyector Hisense PL2 láser 4K de tiro corto",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 2633.35,
+      "precio_actual": 1345.57,
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 1287.78,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/21J2JMOnsAL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DGV555B8?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Auriculares inalámbricos TONOSHARK con micrófono y 60 horas de autonomía",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 41.99,
+      "precio_actual": 17.99,
+      "descuento_porcentaje": 57,
+      "ahorro_euros": 24,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41vwvw3NUGL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F7J2DK9K?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
+    {
+      "titulo": "Colgante para pulseras TINSLO de plata de ley 925 con circonio cúbico",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 16.99,
+      "precio_actual": 6.64,
+      "descuento_porcentaje": 61,
+      "ahorro_euros": 10.35,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41ogQdsu5kL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0B9M8LZ5G?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "10:00"
+    },
     {
       "titulo": "Casco de bicicleta de montaña KINGBIKE NTA-8776 talla L (58-62 cm)",
       "condicion": "Estado: ¡Nuevo!",
