@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-30T17:31:03+01:00",
+  "actualizado": "2026-11-30T18:00:51+01:00",
   "ofertas": [
+    {
+      "titulo": "Portatartas Relaxdays 2 pisos 24 cupcakes",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 29.99,
+      "precio_actual": 20.11,
+      "descuento_porcentaje": 33,
+      "ahorro_euros": 9.88,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31oTfrAG1lL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GQV7JCJ7?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Balón de fútbol meteor FBX talla 4",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 19.63,
+      "precio_actual": 11.99,
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 7.64,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/419BqKIlu2L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08KW5SLLF?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Ratón gaming inalámbrico Pulsar X2A eS ultraligero",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 100.83,
+      "precio_actual": 59.9,
+      "descuento_porcentaje": 41,
+      "ahorro_euros": 40.93,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/31MNWk5RAhL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CLGQK6YW?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Localizador Bluetooth Life360 Tile Pro Negro",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 39.99,
+      "precio_actual": 21.99,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 18,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31iuN+O+zDL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0D637HWC5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Auriculares inalámbricos JLab JBuds Mini",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 49.99,
+      "precio_actual": 23.74,
+      "descuento_porcentaje": 53,
+      "ahorro_euros": 26.25,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/41MjfcXSRvL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DPNH8BTG?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Barra de dominadas de pared Ultimate Body Press con cuatro agarres",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 203.4,
+      "precio_actual": 74,
+      "descuento_porcentaje": 64,
+      "ahorro_euros": 129.4,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/317vMBfQIML._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B003TYJMV2?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Adaptador inalámbrico CarPlay Veout 2 en 1",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 39.99,
+      "precio_actual": 13.99,
+      "descuento_porcentaje": 65,
+      "ahorro_euros": 26,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31-00Xr8PCL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GTV6YGBK?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
+    {
+      "titulo": "Smartwatch IOWODO con llamadas Bluetooth y pantalla de 1,91 ″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 99.99,
+      "precio_actual": 25.99,
+      "descuento_porcentaje": 74,
+      "ahorro_euros": 74,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/414LHx0Y4OL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0HHMQTWD6?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "18:00"
+    },
     {
       "titulo": "Gafas de sol Dolce & Gabbana 0DG6187, calibre 53",
       "condicion": "Estado: Muy Bueno",
