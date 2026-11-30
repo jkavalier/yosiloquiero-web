@@ -1,6 +1,66 @@
 {
-  "actualizado": "2026-11-30T14:00:50+01:00",
+  "actualizado": "2026-11-30T15:00:35+01:00",
   "ofertas": [
+    {
+      "titulo": "Mando con cable PowerA Pikachu Sentimientos para Nintendo Switch",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 33.35,
+      "precio_actual": 20.99,
+      "descuento_porcentaje": 37,
+      "ahorro_euros": 12.36,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/51sB0PlZCCL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BTMSRN2D?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Aspiradora escoba sin cable Lefant V1 60 KPa",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 199.99,
+      "precio_actual": 119.99,
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 80,
+      "valoracion": 4,
+      "imagen_url": "https://m.media-amazon.com/images/I/411VbyBGeRL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GWCQB4LN?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Cartera tarjetero LORZOR con monedero y bloqueo RFID",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 79.99,
+      "precio_actual": 46.41,
+      "descuento_porcentaje": 42,
+      "ahorro_euros": 33.58,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41YRjHeXtrL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F9WVTJM8?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Tarjeta microSD PNY Elite 64GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 14.99,
+      "precio_actual": 8.47,
+      "descuento_porcentaje": 43,
+      "ahorro_euros": 6.52,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/41tdky7PYkL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07R59GM87?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Bolso tote ALPAKA Elements Tote S 9L para portátil de 11″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 50,
+      "precio_actual": 27.5,
+      "descuento_porcentaje": 45,
+      "ahorro_euros": 22.5,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/31d-kq+JNRL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FM6W8PBN?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
     {
       "titulo": "Silla gaming COLAMY con reposapiés y soporte lumbar",
       "condicion": "Estado: Como Nuevo",
