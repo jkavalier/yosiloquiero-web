@@ -1,6 +1,102 @@
 {
-  "actualizado": "2026-11-30T16:00:31+01:00",
+  "actualizado": "2026-11-30T17:00:49+01:00",
   "ofertas": [
+    {
+      "titulo": "Mango ajustable para kettlebell Yes4All Neo Verde",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 23.95,
+      "precio_actual": 16.79,
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 7.16,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/4114B2VYn8L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08SQB7643?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Taladro percutor Bosch EasyImpact 18V-40 con batería de 2,0 Ah",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 105.67,
+      "precio_actual": 72.29,
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 33.38,
+      "valoracion": 4.8,
+      "imagen_url": "https://m.media-amazon.com/images/I/41uqsMWZksL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0B76XX557?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Barra de resorte de musculación DOBEN para pectorales y hombros",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 39.99,
+      "precio_actual": 26.06,
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 13.93,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/51hQe1GS82L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07PZT9C9C?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Candado de seguridad Kensington K64440WW con llave y cable anticorte",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 61.18,
+      "precio_actual": 34.72,
+      "descuento_porcentaje": 43,
+      "ahorro_euros": 26.46,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31PZYIgSKKL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01N2AMAVA?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Altavoz inteligente Amazon Echo Show 5 con pantalla táctil de 5,5 ″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 119.99,
+      "precio_actual": 64.99,
+      "descuento_porcentaje": 46,
+      "ahorro_euros": 55,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31HQnzAwgeL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09B2TH45G?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Soporte elevador de monitor suptek MST004, 37 x 23,5 cm",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 18.04,
+      "precio_actual": 9.65,
+      "descuento_porcentaje": 47,
+      "ahorro_euros": 8.39,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/31zWHDsVWfL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08CK3NMMX?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Termo Stanley Quencher H2.0 FlowState 1,18 L Ash",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 50,
+      "precio_actual": 25,
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 25,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31NJ5E3f97L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DFWVN7KM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
+    {
+      "titulo": "Chimenea eléctrica de pared Klarstein 2000W con llama LED y mando a distancia",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 749.99,
+      "precio_actual": 362.74,
+      "descuento_porcentaje": 52,
+      "ahorro_euros": 387.25,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31Qxqsa07jL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07JH52F7M?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:00"
+    },
     {
       "titulo": "Cafetera de cápsulas Krups Piccolo XS KP1A3110, 15 bares",
       "condicion": "Estado: Muy Bueno",
