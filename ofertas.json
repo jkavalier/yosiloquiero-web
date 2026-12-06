@@ -1,6 +1,71 @@
 {
-  "actualizado": "2026-12-06T14:00:48+01:00",
+  "actualizado": "2026-12-06T15:00:48+01:00",
   "ofertas": [
+    {
+      "titulo": "Pistola de masaje Beurer MG 185 con 5 accesorios",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 120.8,
+      "precio_actual": 84.45,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 36.35,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/41J3llF5HFL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B09QCDG6HM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Portátil HP 200 G2i 16″ 512 GB SSD",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 1631.87,
+      "precio_actual": 1148.35,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 483.52,
+      "valoracion": 0,
+      "imagen_url": "https://www.hp.com/es-es/shop/media/catalog/product/2/a/2a1119a8-b861-46de-96ad-2422d08c5c17.png?store=es-es&width=1750&height=1285&auto=webp&format=pjpg&fit=bounds&image-type=image",
+      "url_producto": "https://pdt.tradedoubler.com/click?a(3498086)p(245745)product(38866-DG8K7AT%23ABE)ttid(19)url(https%3A%2F%2Fwww.hp.com%2Fes-es%2Fshop%2Fproducts%2Flaptops%2Fhp-200-g2i-16-inch-notebook-pc-dg8k7at-abe)",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Tabla de paddle inflable FunWater 11'6\"",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 189.99,
+      "precio_actual": 109.48,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 42,
+      "ahorro_euros": 80.51,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/519Yq9DD6mL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CCJ37Y6K?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Tostadora Bosch MyMoment TAT3M121 para 2 rebanadas",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 46.35,
+      "precio_actual": 23.44,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 22.91,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41RlxHa2eNL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0CF2QP7C5?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
+    {
+      "titulo": "Kit de teclado y ratón USB Vultech KM-811, QWERTY italiano",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 23.91,
+      "precio_actual": 9.36,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 61,
+      "ahorro_euros": 14.55,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/31feVlRoSsL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F7RC6QLL?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "15:00"
+    },
     {
       "titulo": "Dispensador de aceite de vidrio OXO Good Grips 355 mL",
       "condicion": "Estado: Muy Bueno",
