@@ -1,6 +1,58 @@
 {
-  "actualizado": "2026-12-06T15:00:48+01:00",
+  "actualizado": "2026-12-06T16:00:53+01:00",
   "ofertas": [
+    {
+      "titulo": "Barra de sonido Samsung HW-QS750F/ZF 3.1.2 canales",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 432.46,
+      "precio_actual": 283.87,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 34,
+      "ahorro_euros": 148.59,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/31aC1x93XdL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F1D981ZR?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:00"
+    },
+    {
+      "titulo": "Accesorio de entrenamiento Versa Gripps Pro, talla Med/LG, morado",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 86.48,
+      "precio_actual": 53.05,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 39,
+      "ahorro_euros": 33.43,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41y7uW9IjZL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B00YYTPRCY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:00"
+    },
+    {
+      "titulo": "Mochila de viaje Tolaccea 30L para portátil 15,6 ″",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 81.93,
+      "precio_actual": 42.85,
+      "referencia_precio": "media_keepa",
+      "descuento_porcentaje": 48,
+      "ahorro_euros": 39.08,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/41PDnKtqBDL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GFCSYT37?tag=yosiloquiero-wb-21&ref=nosim&smid=A1ZQP61PKGW99X",
+      "hora": "16:00"
+    },
+    {
+      "titulo": "Auriculares supraaurales Panasonic RP-HT090E-H con cable de 5 m",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 25.1,
+      "precio_actual": 12.64,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 50,
+      "ahorro_euros": 12.46,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/311geU2MEsL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B00009LHI7?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "16:00"
+    },
     {
       "titulo": "Pistola de masaje Beurer MG 185 con 5 accesorios",
       "condicion": "Estado: Como Nuevo",
