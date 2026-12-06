@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T10:01:13+01:00",
+  "actualizado": "2026-12-06T11:00:59+01:00",
   "ofertas": [
+    {
+      "titulo": "Báscula de cocina digital AMIR 500 g/0,01 g",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 21.22,
+      "precio_actual": 12.41,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 42,
+      "ahorro_euros": 8.81,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/41uhuFHMBUL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B01HCR7ZQU?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Disco SSD SANDISK 320 250 GB",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 84.99,
+      "precio_actual": 48.64,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 43,
+      "ahorro_euros": 36.35,
+      "valoracion": 5,
+      "imagen_url": "https://m.media-amazon.com/images/I/312Onl0A97L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0H1WRLBXT?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
+    {
+      "titulo": "Soporte para portátil Kensington Easy Riser 12-17 ″",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 34.49,
+      "precio_actual": 18.52,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 46,
+      "ahorro_euros": 15.97,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/313gZ0pDh9L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0007YB8NM?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "11:00"
+    },
     {
       "titulo": "Altavoces Bluetooth Audioengine HD4 120W",
       "condicion": "Estado: ¡Nuevo!",
