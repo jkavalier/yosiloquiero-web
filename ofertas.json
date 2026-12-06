@@ -1,6 +1,45 @@
 {
-  "actualizado": "2026-12-06T21:00:53+01:00",
+  "actualizado": "2026-12-06T22:00:37+01:00",
   "ofertas": [
+    {
+      "titulo": "Cámara mirrorless Panasonic LUMIX S5II con objetivo 50mm F1.8",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 1794.48,
+      "precio_actual": 1231.57,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 31,
+      "ahorro_euros": 562.91,
+      "valoracion": 4.7,
+      "imagen_url": "https://m.media-amazon.com/images/I/414tjOLUuCL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0C5DTQRVZ?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "22:00"
+    },
+    {
+      "titulo": "Reproductor de CD portátil MAITE Bluetooth con temporizador",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 42.99,
+      "precio_actual": 28.07,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 35,
+      "ahorro_euros": 14.92,
+      "valoracion": 4.5,
+      "imagen_url": "https://m.media-amazon.com/images/I/51m-p72HBGL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0BLRPS6QY?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "22:00"
+    },
+    {
+      "titulo": "Espumador de leche Bialetti 150 ml blanco",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 70.6,
+      "precio_actual": 33.39,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 53,
+      "ahorro_euros": 37.21,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31f4XSJdfVL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07NW7XFPS?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "22:00"
+    },
     {
       "titulo": "Válvula termostática inteligente Eve Thermo Matter 5ª gen",
       "condicion": "Estado: Muy Bueno",
