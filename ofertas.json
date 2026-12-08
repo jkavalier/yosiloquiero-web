@@ -1,6 +1,71 @@
 {
-  "actualizado": "2026-12-08T17:01:07+01:00",
+  "actualizado": "2026-12-08T17:30:35+01:00",
   "ofertas": [
+    {
+      "titulo": "Gafas de sol deportivas KANASTAL polarizadas azul espejo",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 21.99,
+      "precio_actual": 15.32,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 6.67,
+      "valoracion": 4.2,
+      "imagen_url": "https://images-na.ssl-images-amazon.com/images/I/316imXvCf0L.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0FY2XFD68?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Oakley Frogskins Lite montura negra mate",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 139,
+      "precio_actual": 95.2,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 43.8,
+      "valoracion": 0,
+      "imagen_url": "https://www.afflelou.es/media/catalog/product/f/a/fab__lus__00888392326843__0oo9374__front_l7yh6r5fghy83dkc.png",
+      "url_producto": "https://pdt.tradedoubler.com/click?a(3498086)p(408050)product(260061-00888392326843)ttid(19)url(https%3A%2F%2Fwww.afflelou.es%2Fgafas-de-sol-hombre%2Foakley%2Foo9374-oo9374-63-937402.html)",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Polaroid PLD 2133/S polarizadas",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 32.41,
+      "precio_actual": 21.96,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 32,
+      "ahorro_euros": 10.45,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/21JCJSHad0L._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B001ECBYFI?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Vans Spicoli Carey",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 20,
+      "precio_actual": 12,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 40,
+      "ahorro_euros": 8,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/31GJUJ74-KL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0F7RLY733?tag=yosiloquiero-wb-21&ref=nosim&smid=A1AT7YVPFBWXBL",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Hawkers Fusion Brown Audrey",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 44.99,
+      "precio_actual": 16.98,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 62,
+      "ahorro_euros": 28.01,
+      "valoracion": 4.4,
+      "imagen_url": "https://m.media-amazon.com/images/I/21Wz8fH+-DL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B07QR5YD8S?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
     {
       "titulo": "Cama para perros Amazon Basics grande de espuma viscoelástica con gel",
       "condicion": "Estado: Muy Bueno",
