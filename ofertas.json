@@ -1,6 +1,71 @@
 {
-  "actualizado": "2026-12-09T18:01:07+01:00",
+  "actualizado": "2026-12-09T18:30:37+01:00",
   "ofertas": [
+    {
+      "titulo": "Kit de pintura Diamond Dotz Águila calva y bandera 71,12 x 55,9 cm",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 83.07,
+      "precio_actual": 53.31,
+      "referencia_precio": "media_keepa",
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 29.76,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/51GHx3jn-qL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B06Y2L39FW?tag=yosiloquiero-wb-21&ref=nosim&smid=A1R64IUNVWPSMR",
+      "hora": "18:30"
+    },
+    {
+      "titulo": "Puzzle de 750 piezas Galison Mackenzie-Childs Blooming Kettle",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 31.15,
+      "precio_actual": 20.04,
+      "referencia_precio": "media_keepa",
+      "descuento_porcentaje": 36,
+      "ahorro_euros": 11.11,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/51PNhl4z7oL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/073537127X?tag=yosiloquiero-wb-21&ref=nosim&smid=AGSMIELAHCUUW",
+      "hora": "18:30"
+    },
+    {
+      "titulo": "Rompecabezas AQUARIUS Where's Waldo Wild Wild West de 1000 piezas",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 57.87,
+      "precio_actual": 32.8,
+      "referencia_precio": "media_keepa",
+      "descuento_porcentaje": 43,
+      "ahorro_euros": 25.07,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/516PNVWZWhL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08SQ558W6?tag=yosiloquiero-wb-21&ref=nosim&smid=A33SXG4HFQULNN",
+      "hora": "18:30"
+    },
+    {
+      "titulo": "Kit de diorama CUTEBEE Casa en Miniatura de Madera con Luz",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 38.99,
+      "precio_actual": 19.99,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 49,
+      "ahorro_euros": 19,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/516lQ1RrVuL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0GD6B1R8B?tag=yosiloquiero-wb-21&ref=nosim&smid=AOM35N27K8TO1",
+      "hora": "18:30"
+    },
+    {
+      "titulo": "Juego de construcción LEGO Ninjago Lasha's Bite Cycle 250 piezas",
+      "condicion": "Estado: ¡Nuevo!",
+      "precio_anterior": 712.26,
+      "precio_actual": 170.26,
+      "referencia_precio": "media_keepa",
+      "descuento_porcentaje": 76,
+      "ahorro_euros": 542,
+      "valoracion": 4.6,
+      "imagen_url": "https://m.media-amazon.com/images/I/61P4NCmpbxL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B007Q0OMU6?tag=yosiloquiero-wb-21&ref=nosim&smid=A8ZZTUQ8GZK8C",
+      "hora": "18:30"
+    },
     {
       "titulo": "TV OLED LG OLED48C54LA 48″",
       "condicion": "Estado: ¡Nuevo!",
