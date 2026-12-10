@@ -1,6 +1,58 @@
 {
-  "actualizado": "2026-12-10T17:01:14+01:00",
+  "actualizado": "2026-12-10T17:30:42+01:00",
   "ofertas": [
+    {
+      "titulo": "Gafas de sol Carrera 3043/S talla 56/17/140",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 63.48,
+      "precio_actual": 44.61,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 18.87,
+      "valoracion": 4.9,
+      "imagen_url": "https://m.media-amazon.com/images/I/31-3tNVAffL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0DGGQTSZR?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Ray-Ban 2140, 50 mm",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 177,
+      "precio_actual": 124.78,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 30,
+      "ahorro_euros": 52.22,
+      "valoracion": 4.3,
+      "imagen_url": "https://m.media-amazon.com/images/I/21SdvVPl8FL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B001GNBJPA?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Hawkers ONE UPTOWN unisex",
+      "condicion": "Estado: Como Nuevo",
+      "precio_anterior": 59.99,
+      "precio_actual": 19.29,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 68,
+      "ahorro_euros": 40.7,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31tHww6WcOL._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B0C88T8H2H?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
+    {
+      "titulo": "Gafas de sol Hawkers LAX polarizadas",
+      "condicion": "Estado: Muy Bueno",
+      "precio_anterior": 59.99,
+      "precio_actual": 14.48,
+      "referencia_precio": "oferta_amazon",
+      "descuento_porcentaje": 76,
+      "ahorro_euros": 45.51,
+      "valoracion": 4.2,
+      "imagen_url": "https://m.media-amazon.com/images/I/31kUM8+SuHS._SL500_.jpg",
+      "url_producto": "https://www.amazon.es/dp/B08TMGVJGS?tag=yosiloquiero-wb-21&ref=nosim",
+      "hora": "17:30"
+    },
     {
       "titulo": "Temporizador de cocina YOOYIST 4 canales",
       "condicion": "Estado: Como Nuevo",
